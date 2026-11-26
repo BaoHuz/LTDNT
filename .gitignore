@@ -1,0 +1,46 @@
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+ehthumbs.db
+[Dd]esktop.ini
+
+# .NET / ASP.NET Core
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+publish/
+Publish/
+*.dll
+*.exe
+
+# Flutter
+.dart_tool/
+.build/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.packages
+.widget_preview/
+android/local.properties
+*.iml
+
+# IDE
+.idea/
+.vscode/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# App uploads (runtime data)
+AppUploads/
+
+# GitHub auto-generated
+.github/modernize/

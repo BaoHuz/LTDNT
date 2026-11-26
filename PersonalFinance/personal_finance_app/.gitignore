@@ -1,0 +1,14 @@
+.dart_tool/
+.idea/
+.flutter-plugins-dependencies
+build/
+android/local.properties
+*.iml
+.metadata
+# Widget Preview related
+.widget_preview/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
